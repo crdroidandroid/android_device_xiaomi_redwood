@@ -268,9 +268,6 @@ PRODUCT_COPY_FILES += \
 
 # Kernel
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
-LOCAL_KERNEL := device/xiaomi/redwood-kernel/Image
-PRODUCT_COPY_FILES += \
-	$(LOCAL_KERNEL):kernel
 
 # Lineage Health
 PRODUCT_PACKAGES += \
